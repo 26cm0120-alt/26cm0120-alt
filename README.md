@@ -23,6 +23,7 @@
 | 作品で使用した経験がある | Unity / C#、Node.js・JavaScript、HTML / CSS、Firebase（Firestore） |
 | 制作・運用の中で触れた | Cloudflare Workers / D1 / R2、Docker、GitHub Actions（AIの支援を受けながら設定・運用した経験があります。仕組みは学習中です） |
 | ツール | Git / GitHub、Xcode、VS Code、Android Studio（いずれも基本的な使い方を学習中です） |
+| AIの活用事例 | 仕様書をもとにした実装の補助、コードレビューとテスト結果の確認、既存コードの読み解き（学習用ノートの作成）、仕様書や運用ドキュメントの作成補助に活用しています。仕様や設計の判断と、最終的な動作確認は自分で行っています |
 
 ## 現在取り組んでいること
 
