@@ -22,8 +22,10 @@
 | 学習中の中心分野 | Swift / SwiftUI（授業とチーム制作で学習中。SwiftUIの画面づくりを担当した経験があります） |
 | 作品で使用した経験がある | Unity / C#、Node.js・JavaScript、HTML / CSS、Firebase（Firestore） |
 | 制作・運用の中で触れた | Cloudflare Workers / D1 / R2、Docker、GitHub Actions（AIの支援を受けながら設定・運用した経験があります。仕組みは学習中です） |
-| ツール | Git / GitHub、Xcode、VS Code、Android Studio、IntelliJ IDEA、bolt.new、Expo Go（いずれも基本的な使い方を学習中です） |
-| AIの活用 | 使用ツール：ChatGPT（Codex）、Gemini、Cursor、GitHub Copilot、Claude、Muse、Microsoft Copilot、Genspark、Cline。仕様書をもとにした実装の補助、コードレビューとテスト確認、コードの読み解き、ドキュメント作成の補助に活用しています。仕様や設計の判断と、最終的な動作確認は自分で行っています |
+| ツール | Git / GitHub、Xcode、VS Code、Android Studio（いずれも基本的な使い方を学習中です） |
+| AIの活用事例 | 使用ツール：ChatGPT（Codex）、GitHub Copilot、Claude。仕様書をもとにした実装の補助、コードレビューとテスト確認、コードの読み解き、ドキュメント作成の補助に活用しています。仕様や設計の判断と、最終的な動作確認は自分で行っています |
+
+![Most Used Languages](most-used-languages.svg)
 
 ## 仕様書（docs）について
 
