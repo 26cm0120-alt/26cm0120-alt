@@ -8,6 +8,7 @@
 
 | タイトル | 概要 | 使用技術 | 担当・工夫 |
 | --- | --- | --- | --- |
+| [まいにちクエストボード（DailyTasksGame）](https://github.com/26cm0120-alt/DailyTasksGame) | ゲームのデイリー／ウィークリータスク管理アプリ。仕様書をもとに個人開発し、Phase 1〜7 を完了 | Swift / SwiftUI、SwiftData | 仕様書の作成から実装・テスト・実機確認まで一人で担当。AI支援ツールをレビューと検証に活用 |
 | [What's gathered? Run! ― ワギャラン](https://github.com/26cm0120-alt/What-s-gathered-Run-) | 迷宮探索 × カードしりとりのiOSゲーム（チーム制作・開発中） | Swift / SwiftUI | SwiftUIでの画面づくり（タイトル〜探索〜結果表示）と、迷宮生成の仕組みを担当 |
 | [マシロのトリックパンプキン祭り](https://github.com/26cm0120-alt/mashiro-trick-pumpkin) | 強制横スクロールの2Dアクションゲーム。高校の文化祭出展を目標に約3か月で制作した、初めてのゲーム制作 | Unity / C# | 企画から実装まで一人で制作。Windows版をGitHub Releasesで公開 |
 | [Discord 読み上げBot](https://github.com/26cm0120-alt/Discord-Bot) | 1サーバー専用の読み上げBot。実サーバーで日常的に使われている | Node.js / VOICEVOX | 開発と運用。読み上げ遅延の計測など、運用しながら改善を継続 |
@@ -37,8 +38,7 @@ DailyTasksGameでは、「仕様書の内容だけで、誰が作っても同じ
 
 ## 現在取り組んでいること
 
-- DailyTasksGame（ゲームのデイリータスク管理アプリ）の個人開発。仕様書を作成し、Phase 3（ストリークとゲーム詳細）を開発中
-- Minecraft Realms向けAI Bot「TAKEN」の改修（趣味のコミュニティ向け）
+- DailyTasksGame の個人開発。仕様書を作成し、Phase 1〜7 を完了。ゲームごとの通知オン／オフを実装し、正式名「まいにちクエストボード」とアイコンを決定。配布方針は未定で、実機で使いながら改善中。
 - ワギャランの開発継続（個人フォークでの共有ランキングなど）
 - コードの仕組みを自分の言葉で説明できるようにすること、エラーや不具合を自分で切り分けて直すこと
 - 新卒採用への応募（2028年3月卒業見込み）
