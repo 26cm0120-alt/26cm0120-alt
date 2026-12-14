@@ -2,6 +2,8 @@
 
 日本電子専門学校 モバイルアプリケーション開発科の学生です。iOSエンジニアを志望しています。
 
+ポートフォリオサイト：[https://26cm0120-alt.github.io/portfolio/](https://26cm0120-alt.github.io/portfolio/)
+
 > **In English:** Shuichi Takeoka — student of mobile application development at Japan Electronics College, graduating in March 2028. Aspiring iOS engineer working mainly with Swift / SwiftUI; I also build community tools with Node.js and Cloudflare. I write specifications before implementation and use AI tools (ChatGPT / Codex, GitHub Copilot, Claude) as assistants, while design decisions and final checks are my own.
 
 ## 主な作品
